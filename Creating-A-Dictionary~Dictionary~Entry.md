@@ -4,11 +4,10 @@ The `entry` tag defines a single dictionary entry. The entry may have multiple u
 
 ## Attributes
 
-* term
-	* the word that the entry is about
-	* **required**
-* reading
-	* the kana-only version of `term`
+| attribute | required | description |
+| --- | --- | --- |
+| `term` | yes | the word that the entry is about |
+| `reading` | no | the kana only version of `term` |
 
 ## Children
 
