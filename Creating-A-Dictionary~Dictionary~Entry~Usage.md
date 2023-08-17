@@ -4,9 +4,10 @@
 
 ## Children
 
-* [tag](#tag)
-* [pitch](#pitch)
-* [definition](#definition)
+* [[tag|Creating-A-Dictionary\~Dictionary\~Entry\~Usage\~Tag]]
+* [[pitch|Creating-A-Dictionary\~Dictionary\~Entry\~Usage\~Pitch]]
+* [[info|Creating-A-Dictionary\~Dictionary\~Entry\~Usage\~Info]]
+* [[definition|Creating-A-Dictionary\~Dictionary\~Entry\~Usage\~Definition]]
 
 ## Examples
 
