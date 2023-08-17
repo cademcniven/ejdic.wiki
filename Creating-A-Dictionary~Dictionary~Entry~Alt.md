@@ -20,6 +20,7 @@ The following table lists which tags are allowed in the `kanji_info` attribute. 
 | `io` | irregular okurigana usage |
 | `oK` | word containing out-dated kanji or kanji usage |
 | `rK` | rarely-used kanji form |
+| `sK` | search-only kanji form |
 
 ## Examples
 
