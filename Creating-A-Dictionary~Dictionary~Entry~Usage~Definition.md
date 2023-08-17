@@ -4,9 +4,9 @@ The `definition` tag contains the definition of the usage, and optionally exampl
 
 ## Attributes
 
-* value
-	* the definition
-	* **required**
+| attribute | required | description |
+| --- | --- | --- |
+| `value` | yes | the definition |
 
 ## Children
 
