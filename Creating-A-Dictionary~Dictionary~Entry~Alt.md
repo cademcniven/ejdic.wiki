@@ -4,8 +4,22 @@ The `alt` tag describes alternate kanji forms of the word.
 
 ## Attributes
 
-* kanji_info
-	* tags about the kanji usage in the alt form
+| attribute | required | description |
+| --- | --- | --- |
+| `kanji_info` | no | tags about the kanji usage in the alt form |
+
+### Kanji Info
+
+The following table lists which tags are allowed in the `kanji_info` attribute. Any other tags will be ignored.
+
+| tag | description |
+| --- | --- |
+| `ateji` | ateji (phonetic) reading |
+| `ik` | word containing irregular kana usage |
+| `iK` | word containing irregular kanji usage |
+| `io` | irregular okurigana usage |
+| `oK` | word containing out-dated kanji or kanji usage |
+| `rK` | rarely-used kanji form |
 
 ## Examples
 
