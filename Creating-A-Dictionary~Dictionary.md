@@ -4,9 +4,9 @@ The `dictionary` tag is the outermost tag. Every dictionary file will contain ex
 
 ## Attributes
 
-* name
-    * the name of the dictionary
-	* **required**
+| attribute | required | description |
+| --- | --- | --- |
+| `name` | yes | the name of the dictionary|
 
 ## Children
 
