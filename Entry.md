@@ -11,11 +11,11 @@ The `entry` tag defines a single dictionary entry. The entry may have multiple u
 
 ## Children
 
-* [[see|Creating-A-Dictionary\~Dictionary\~Entry\~See]]
-* [[alt|Creating-A-Dictionary\~Dictionary\~Entry\~Alt]]
-* [[alt_reading|Creating-A-Dictionary\~Dictionary\~Entry\~Alt_Reading]]
-* [[frequency|Creating-A-Dictionary\~Dictionary\~Entry\~Frequency]]
-* [[usage|Creating-A-Dictionary\~Dictionary\~Entry\~Usage]]
+* [[see|See]]
+* [[alt|Alt]]
+* [[alt_reading|Alt_Reading]]
+* [[frequency|Frequency]]
+* [[usage|Usage]]
 
 ## Examples
 
