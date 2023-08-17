@@ -10,7 +10,7 @@ The `dictionary` tag is the outermost tag. Every dictionary file will contain ex
 
 ## Children
 
-* [[entry|Creating-A-Dictionary\~Dictionary\~Entry]]
+* [[entry|Entry]]
 
 ## Examples
 
