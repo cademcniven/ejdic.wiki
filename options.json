@@ -8,8 +8,7 @@
     "exclude": [],
     "order": [
       "Home.md",
-      "Creating-A-Dictionary.md",
-      "test.md"
+      "Creating-A-Dictionary.md"
     ]
   },
   "separator": "~",
