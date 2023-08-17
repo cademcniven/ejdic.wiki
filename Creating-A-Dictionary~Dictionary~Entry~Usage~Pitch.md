@@ -4,9 +4,9 @@ The `pitch` tag contains pitch accent information for the usage of a word.
 
 ## Attributes
 
-* value
-	* the [pitch number](https://en.wikibooks.org/wiki/Japanese/Pitch_accent)
-	* **required**
+| attribute | required | description |
+| --- | --- | --- |
+| `value` | yes | the [pitch number](https://en.wikibooks.org/wiki/Japanese/Pitch_accent) |
 
 ## Examples
 
