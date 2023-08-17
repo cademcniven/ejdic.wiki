@@ -10,3 +10,15 @@ Valid tags are the ones allowed in JMDict. See [Jisho Docs](https://jisho.org/do
 <tag>v1</tag>
 <tag>vi</tag>
 ```
+
+```xml
+<entry term="ひくひく">
+    <usage>
+        <tag>adv</tag>
+        <tag>adv-to</tag>
+        <tag>vs</tag>
+        <tag>on-mim</tag>
+        <definition value="twitching"/>
+    </usage>
+</entry>
+```
