@@ -4,11 +4,10 @@ The `example` tag contains an example sentence, and optionally a translation of 
 
 ## Attributes
 
-* value
-	* the example sentence
-	* **required**
-* translation
-	* a translation of the example sentence
+| attribute | required | description |
+| --- | --- | --- |
+| `value` | yes | the example sentence |
+| `translation` | no | a translation of the example sentence |
 
 ## Examples
 
