@@ -10,8 +10,8 @@ The `definition` tag contains the definition of the usage, and optionally exampl
 
 ## Children
 
-* [see](#see)
-* [example](#example)
+* [[see|Creating-A-Dictionary\~Dictionary\~Entry\~See]]
+* [[example|Creating-A-Dictionary\~Dictionary\~Entry\~Usage\~Definition\~Example]]
 
 ## Examples
 
