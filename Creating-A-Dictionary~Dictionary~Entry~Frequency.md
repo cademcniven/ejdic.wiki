@@ -7,3 +7,18 @@ The `frequency` tag contains information about how common a word is according to
 ```xml
 <frequency>260</frequency>
 ```
+
+```xml
+<entry term="鯔背" reading="いなせ">
+    <frequency>36379</frequency>
+    <frequency>28403</frequency>
+    <frequency>91538</frequency>
+    <usage>
+        <tag>adj-na</tag>
+        <tag>uk</tag>
+        <definition value="gallant"/>
+        <definition value="dashing"/>
+        <definition value="smart"/>
+    </usage>
+</entry>
+```
