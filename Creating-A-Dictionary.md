@@ -1,0 +1,1 @@
+Click the sidebar to view the components needed to create a dictionary
