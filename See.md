@@ -9,7 +9,7 @@ The `see` tag contains another related term.
 ```
 
 ```xml
-<entry reading="ひかり">
+<entry term="ひかり">
     <usage>
         <tag>n</tag>
         <see>こだま</see>
