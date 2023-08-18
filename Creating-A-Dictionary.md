@@ -9,7 +9,7 @@ The `ejdic` file is generated from the `XML` file to be more performant, *but* i
 
 The `XML` format is designed to be as straightforward as possible, so working with it hopefully won't be too painful.
 
-To get started understanding the format, check out the [[dictionary|Creating-A-Dictionary\~Dictionary]] specifications, or use the sidebar to view the element you're interested in.
+To get started understanding the format, check out the [[dictionary|Dictionary]] specifications, or use the sidebar to view the element you're interested in.
 
 You can also view the script used to convert [jmdict](https://www.edrdg.org/jmdict/j_jmdict.html) to this format [here](https://gist.github.com/BigBoyBarney/ff18ac545e3272b2c17276bd25d555c9).
 
