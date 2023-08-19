@@ -3,6 +3,7 @@
     * [Dictionary](./Dictionary)
       * [Entry](./Entry)
         * [Alt](./Alt)
+        * [Source_Lang](./Source_Lang)
         * [Alt_Reading](./Alt_Reading)
         * [Frequency](./Frequency)
         * [Usage](./Usage)
