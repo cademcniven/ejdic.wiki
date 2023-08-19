@@ -8,7 +8,6 @@ The `entry` tag defines a single dictionary entry. The entry may have multiple u
 | --- | --- | --- |
 | `term` | yes | the word that the entry is about |
 | `reading` | no | the kana only version of `term` |
-| `source_language` | no | the language-of-origin for loanwords |
 
 ## Children
 
