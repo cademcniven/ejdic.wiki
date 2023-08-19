@@ -8,6 +8,7 @@ The `example` tag contains an example sentence, and optionally a translation of 
 | --- | --- | --- |
 | `value` | yes | the example sentence |
 | `translation` | no | a translation of the example sentence |
+| `source` | no | where the example sentence came from |
 
 ## Examples
 
@@ -16,5 +17,5 @@ The `example` tag contains an example sentence, and optionally a translation of 
 ```
 
 ```xml
-<example value="彼女はきれいな目をしている。" />
+<example value="彼女はきれいな目をしている。" source="tatoeba" />
 ```
