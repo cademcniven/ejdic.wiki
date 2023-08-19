@@ -2,6 +2,12 @@
 
 `usage` is equivalent to a "sense" in some other dictionary formats.
 
+## Attributes
+
+| attribute | required | description |
+| --- | --- | --- |
+| `source` | no | where the usage information came from |
+
 ## Children
 
 * [[tag|Tag]]
@@ -50,7 +56,7 @@
 ```
 
 ```xml
-<usage>
+<usage source="jmdict">
 	<tag>suf</tag>
 	<pitch>1</pitch>
 	<definition value="somewhat; -ish">
