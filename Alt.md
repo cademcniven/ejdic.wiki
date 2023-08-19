@@ -30,25 +30,22 @@ The following table lists which tags are allowed in the `kanji_info` attribute. 
 ## Examples
 
 ```xml
-<alt>ごみ箱</alt>
-<alt kanji_info="ateji">護美箱</alt>
-<alt kanji_info="rK">塵箱</alt>
-<alt kanji_info="rK">芥箱</alt>
+<alt value="ごみ箱"/>
+<alt kanji_info="ateji" value="護美箱"/>
+<alt kanji_info="rK" value="塵箱"/>
+<alt kanji_info="rK" value="芥箱"/>
 ```
 
 ```xml
-<entry term="ゴミ箱" reading="ゴミばこ">
-    <alt>ごみ箱</alt>
-    <alt kanji_info="ateji">護美箱</alt>
-    <alt kanji_info="rK">塵箱</alt>
-    <alt kanji_info="rK">芥箱</alt>
-    <alt_reading>ごみばこ</alt_reading>
-    <usage>
-        <tag>n</tag>
-        <definition value="garbage can"/>
-        <definition value="rubbish bin"/>
-        <definition value="trash can"/>
-        <definition value="dustbin"/>
-    </usage>
+<entry term="土竜" reading=" もぐら">
+    <alt value="土龍">
+        <reading tag="gikun">もぐら</reading>
+        <reading tag="gikun">むぐらもち</reading>
+        <reading tag="gikun">むぐら</reading>
+        <reading tag="ok">もぐらもち</reading>
+        <reading tag="ok">どりゅう</reading>
+    </alt>
+    <alt value="モグラ" />
+    <alt value="モグラモチ" />
 </entry>
 ```
