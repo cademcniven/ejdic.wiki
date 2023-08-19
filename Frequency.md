@@ -2,10 +2,16 @@
 
 The `frequency` tag contains information about how common a word is according to some [frequency list](https://en.wikipedia.org/wiki/Word_list).
 
+## Attributes
+
+| attribute | required | description |
+| --- | --- | --- |
+| `source` | no | where the frequency information came from |
+
 ## Examples
 
 ```xml
-<frequency>260</frequency>
+<frequency source="Innocent Ranked">260</frequency>
 ```
 
 ```xml
