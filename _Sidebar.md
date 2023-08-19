@@ -8,6 +8,7 @@
         * [See](<./See (Entry)>)
         * [Source_Lang](./Source_Lang)
         * [Usage](./Usage)
+          * [Antonym](./Antonym)
           * [Definition](./Definition)
             * [Example](./Example)
           * [Info](./Info)
