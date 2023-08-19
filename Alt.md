@@ -6,6 +6,7 @@ The `alt` tag describes alternate kanji forms of the word.
 
 | attribute | required | description |
 | --- | --- | --- |
+| `value` | yes | the alternate kanji form |
 | `kanji_info` | no | tags about the kanji usage in the alt form |
 
 ### Kanji Info
@@ -21,6 +22,10 @@ The following table lists which tags are allowed in the `kanji_info` attribute. 
 | `oK` | word containing out-dated kanji or kanji usage |
 | `rK` | rarely-used kanji form |
 | `sK` | search-only kanji form |
+
+## Children
+
+* [reading](./reading)
 
 ## Examples
 
