@@ -292,7 +292,7 @@ The following tags are valid:
 | yoji | Yojijukugo (four character compound) |
 | zool | Zoology |
 
-Tags are based around [jisho](https://jisho.org/docs) tags. 
+Tags are based around [jisho](https://jisho.org/docs) tags, but aren't exactly 1:1. Namely, `int` was changed to `intj` (because int was a reserved keyword 😭).
 
 Any tags outside of this list will be ignored. Feel free to create an issue if you think a new tag should be added.
 
