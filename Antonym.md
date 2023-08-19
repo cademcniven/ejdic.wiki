@@ -18,7 +18,7 @@ The `antonym` tag contains an antonym of a words usage. It is functionally ident
         <definition value="right"/>
         <definition value="right-hand side"/>
         <example value="２つ目の角を右に曲がりなさい。" translation="Turn right at the second corner."/>
-        <antonym reading="ひだり"></antonym>
+        <antonym reading="ひだり">左</antonym>
     </usage>
 </entry>
 ```
