@@ -11,6 +11,7 @@ The `reading` tag describes a possible reading of a word.
 ## Children
 
 * [[applies_to|applies_to]]
+* [[tag|tag]]
 
 ## Examples
 
