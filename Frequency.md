@@ -9,6 +9,10 @@ The `frequency` tag contains information about how common a word is according to
 | `value` | yes | the frequency number |
 | `source` | no | where the frequency information came from |
 
+## Children
+
+* [[applies_to|applies_to]]
+
 ## General Guidelines
 
 * Frequency should be **numeric** only
