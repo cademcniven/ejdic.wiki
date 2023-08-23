@@ -1,9 +1,12 @@
 # Tag
 
-The `tag` tag is used for 2 things:
+The `tag` tag is used for 3 things:
 
 1. Tagging `<form>`
+2. Tagging `<reading>`
 2. Tagging `<usage>`
+
+There's a specific set of tags allowed for each of these. Any other tags will be stripped from the dictionary upon conversion. Feel free to create an issue if you think a new tag should be added.
 
 ## Tagging `<form`>
 
@@ -17,7 +20,16 @@ The following tags are valid:
 | `io` | irregular okurigana usage |
 | `oK` | word containing out-dated kanji or kanji usage |
 | `rK` | rarely-used kanji form |
-| `sK` | search-only kanji form |
+
+## Tagging `<reading>`
+
+The following tags are valid:
+
+| tag | description |
+| --- | --- |
+| `gikun` | gikun (meaning as reading) or jukujikun (special kanji reading) |
+| `ik` | word containing irregular kana usage |
+| `ok` | out-dated or obsolete kana usage |
 
 ## Tagging `<usage>`
 
@@ -313,8 +325,6 @@ The following tags are valid:
 
 `<usage>` tags are based around [jisho](https://jisho.org/docs) tags, but aren't exactly 1:1. Namely, `int` was changed to `intj` (because int was a reserved keyword 😭).
 
-Any tags outside of this list will be ignored. Feel free to create an issue if you think a new tag should be added.
-
 ## Examples
 
 ```xml
@@ -332,8 +342,17 @@ Any tags outside of this list will be ignored. Feel free to create an issue if y
 ```
 
 ```xml
-<form value="後"/>
-<form value="后">
-    <tag>sK</tag>
+<form value="お釜"/>
+<form value="御釜"/>
+<form value="御竈">
+    <tag>rK</tag>
 </form>
+```
+
+```xml
+<form value="後妻"/>
+<reading value="ごさい"/>
+<reading value="こうさい">
+    <tag>ok</tag>
+</reading>
 ```
