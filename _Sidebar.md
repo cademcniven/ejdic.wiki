@@ -6,6 +6,7 @@
           * [[Tag|Tag]]
         * [[Reading|Reading]]
           * [[Tag|Tag]]
+          * [[Applies_to|applies_to]]
         * [[Frequency|Frequency]]
         * [[Source|Source]]
         * [[Usage|Usage]]
