@@ -1,19 +1,19 @@
-  * [Home](./Home)
-  * [Creating A Dictionary](./Creating-A-Dictionary)
-    * [Dictionary](./Dictionary)
-      * [Entry](./Entry)
-        * [Alt](./Alt)
-          * [Reading](./Reading)
-        * [Alt_Reading](./Alt_Reading)
-        * [Frequency](./Frequency)
-        * [See](<./See (Entry)>)
-        * [Source_Lang](./Source_Lang)
-        * [Usage](./Usage)
-          * [Antonym](./Antonym)
-          * [Definition](./Definition)
-            * [Example](./Example)
-          * [Info](./Info)
-          * [Pitch](./Pitch)
-          * [Tag](./Tag)
-          * [See](./See)
-    * [Examples](./Examples)
+  * [[Home|Home]]
+  * [[Creating A Dictionary|Creating-A-Dictionary]]
+    * [[Dictionary|Dictionary]]
+      * [[Entry|Entry]]
+        * [[Form|form]]
+          * [[Tag|Tag]]
+        * [[Reading|Reading]]
+          * [[Tag|Tag]]
+        * [[Frequency|Frequency]]
+        * [[Source|Source]]
+        * [[Usage|Usage]]
+          * [[Antonym|Antonym]]
+          * [[Definition|Definition]]
+            * [[Example|Example]]
+          * [[Info|Info]]
+          * [[Pitch|Pitch]]
+          * [[Tag|Tag]]
+          * [[See|See]]
+    * [[Examples|Examples]]
