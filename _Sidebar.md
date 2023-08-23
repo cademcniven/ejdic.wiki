@@ -8,6 +8,7 @@
           * [[Tag|Tag]]
           * [[Applies_to|applies_to]]
         * [[Frequency|Frequency]]
+          * [[Applies_to|applies_to]]
         * [[Source|Source]]
         * [[See|see]]
         * [[Usage|Usage]]
