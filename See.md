@@ -2,6 +2,8 @@
 
 The `see` tag contains another related term. It is used to link between entries.
 
+The `see` tag can be a child of either `<entry>` or `<usage>`.
+
 ## Attributes
 
 | attribute | required | description |
