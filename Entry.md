@@ -9,6 +9,7 @@ The `entry` tag defines a single dictionary entry. The entry may have multiple u
 * [[usage|Usage]]
 * [[frequency|Frequency]]
 * [[see|See]]
+* [[source|source]]
 
 ## Examples
 
