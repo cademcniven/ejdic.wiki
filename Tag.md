@@ -8,7 +8,7 @@ The `tag` tag is used for 3 things:
 
 There's a specific set of tags allowed for each of these. Any other tags will be stripped from the dictionary upon conversion. Feel free to create an issue if you think a new tag should be added.
 
-## Tagging `<form`>
+## Tagging `<form>`
 
 The following tags are valid:
 
