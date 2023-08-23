@@ -8,6 +8,10 @@ The `reading` tag describes a possible reading of a word.
 | --- | --- | --- |
 | `value` | yes | the reading of the word |
 
+## Children
+
+* [[applies_to|applies_to]]
+
 ## Examples
 
 ```xml
@@ -37,4 +41,19 @@ The `reading` tag describes a possible reading of a word.
         <definition>second crop</definition>
     </usage>
 </entry>
+```
+
+```xml
+<form value="彼">
+    <tag>rK</tag>
+</form>
+<form value="彼れ">
+    <tag>rK</tag>
+</form>
+<reading value="あれ"/>
+<reading value="あ">
+    <tag>ok</tag>
+    <applies_to>彼</applies_to>
+</reading>
+<reading value="アレ"/>
 ```
