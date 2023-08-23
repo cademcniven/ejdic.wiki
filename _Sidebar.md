@@ -9,6 +9,7 @@
           * [[Applies_to|applies_to]]
         * [[Frequency|Frequency]]
         * [[Source|Source]]
+        * [[See|see]]
         * [[Usage|Usage]]
           * [[Antonym|Antonym]]
           * [[Definition|Definition]]
