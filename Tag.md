@@ -1,6 +1,25 @@
 # Tag
 
-The `tag` tag is used for marking a usage as a certain kind of word (noun, verb, yoji, fish, etc.).
+The `tag` tag is used for 2 things:
+
+1. Tagging `<form>`
+2. Tagging `<usage>`
+
+## Tagging `<form`>
+
+The following tags are valid:
+
+| tag | description |
+| --- | --- |
+| `ateji` | ateji (phonetic) reading |
+| `ik` | word containing irregular kana usage |
+| `iK` | word containing irregular kanji usage |
+| `io` | irregular okurigana usage |
+| `oK` | word containing out-dated kanji or kanji usage |
+| `rK` | rarely-used kanji form |
+| `sK` | search-only kanji form |
+
+## Tagging `<usage>`
 
 The following tags are valid:
 
@@ -292,25 +311,29 @@ The following tags are valid:
 | yoji | Yojijukugo (four character compound) |
 | zool | Zoology |
 
-Tags are based around [jisho](https://jisho.org/docs) tags, but aren't exactly 1:1. Namely, `int` was changed to `intj` (because int was a reserved keyword 😭).
+`<usage>` tags are based around [jisho](https://jisho.org/docs) tags, but aren't exactly 1:1. Namely, `int` was changed to `intj` (because int was a reserved keyword 😭).
 
 Any tags outside of this list will be ignored. Feel free to create an issue if you think a new tag should be added.
 
 ## Examples
 
 ```xml
-<tag>v1</tag>
-<tag>vi</tag>
+<usage>
+    <tag>n</tag>
+    <tag>fam</tag>
+    <tag>male</tag>
+    <tag>arch</tag>
+    <see value="吾妹"/>
+    <info>said of a wife, lover or close female friend</info>
+    <definition>my love</definition>    
+    <definition>my dear</definition>
+    <definition>darling</definition>
+</usage>
 ```
 
 ```xml
-<entry term="ひくひく">
-    <usage>
-        <tag>adv</tag>
-        <tag>adv-to</tag>
-        <tag>vs</tag>
-        <tag>on-mim</tag>
-        <definition value="twitching"/>
-    </usage>
-</entry>
+<form value="後"/>
+<form value="后">
+    <tag>sK</tag>
+</form>
 ```
