@@ -14,7 +14,6 @@ If `source` is omitted, the `<dictionary>` name is used. You shouldn't need to u
 
 * [[antonym]]
 * [[tag]]
-* [[pitch]]
 * [[info]]
 * [[definition]]
 * [[see]]
