@@ -14,7 +14,7 @@
         * [[Usage|Usage]]
           * [[Antonym|Antonym]]
           * [[Definition|Definition]]
-            * [[Example|Example]]
+          * [[Example|Example]]
           * [[Info|Info]]
           * [[Pitch|Pitch]]
           * [[Tag|Tag]]
