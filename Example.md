@@ -10,6 +10,10 @@ The `example` tag contains an example sentence, and optionally a translation of 
 | `source` | no | where the example sentence came from |
 | `source_url` | no | a link to the source of the example sentence |
 
+You can provide a `source` without a `source_url` when it's not relevant.
+
+When no source is provided, the `<dictionary>` name is used.
+
 ## Examples
 
 ```xml
