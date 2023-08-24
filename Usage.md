@@ -8,7 +8,7 @@
 | --- | --- | --- |
 | `source` | no | which dictionary the usage information came from |
 
-If `source` is omitted, the `<dictionary>` name is used.
+If `source` is omitted, the `<dictionary>` name is used. You shouldn't need to use the `source` attribute unless you're creating a dictionary made from multiple dictionaries.
 
 ## Children
 
