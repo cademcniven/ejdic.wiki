@@ -327,6 +327,25 @@ The following tags are valid:
 
 `<usage>` tags are based around [jisho](https://jisho.org/docs) tags, but aren't exactly 1:1. Namely, `int` was changed to `intj` (because int was a reserved keyword 😭).
 
+## Search-only Forms
+
+Tags for `<form>` and `<reading>` include "search-only", which could be a bit of a confusing term. A definition can be found on the [EDRDG wiki](https://www.edrdg.org/wiki/index.php/Editorial_policy#Search-only_Forms):
+
+> From August 2022 a number of surface forms are being included in the dictionary database purely for the purpose are enabling them to be used as search keys. The editors have identified a number of these forms which, although not considered appropriate for inclusion and display in dictionary entries, are used "in the wild" enough for them to be useful for looking up entries. This practice of having search-only forms can be seen in several online dictionaries, for example the Kenkyusha site allows the 手古摺る entry to be found using 手こずる as a search key although that form does not appear in the entry.
+>
+> Examples of the types of forms that are in this category include:
+>
+> * kanji typos (変換ミス);
+> * uncommon 混ぜ書き forms;
+> * uncommon itaiji and kyūjitai;
+> * uncommon variant 外来語 forms;
+> * uncommon irregular okurigana forms;
+> * uncommon irregular readings.
+>
+> These search-only forms are being added at the ends of the sets of surface forms and are being given the tags/attributes of "sK" for forms containing kanji and "sk" for kana-only forms.
+>
+> It is strongly suggested that developers of dictionary apps and sites use these forms for searching purposes, but not show them as part of the full entry. The forms do not participate in the restriction structure and there is nothing to indicate whether they are irregular (e.g. 変換ミス) or just uncommon (e.g. itaiji). Displaying them alongside the non-sk/sK forms would be confusing and unhelpful for users. (This concealment approach is currently implemented in the WWWJDIC server, where a search for 三蜜 will retrieve the ３密/三密 entry but does not show 三蜜 as part of the entry.) 
+
 ## Examples
 
 ```xml
