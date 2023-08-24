@@ -6,67 +6,76 @@
 
 | attribute | required | description |
 | --- | --- | --- |
-| `source` | no | where the usage information came from |
+| `source` | no | which dictionary the usage information came from |
+
+If `source` is omitted, the `<dictionary>` name is used.
 
 ## Children
 
-* [[tag|Tag]]
-* [[pitch|Pitch]]
-* [[info|Info]]
-* [[definition|Definition]]
+* [[antonym]]
+* [[tag]]
+* [[pitch]]
+* [[info]]
+* [[definition]]
+* [[see]]
+* [[example]]
 
 ## Examples
 
 ```xml
 <usage>
-	<tag>n</tag>
-	<pitch>1</pitch>
-	<definition value="eye; eyeball​">
-		<example value="彼女はきれいな目をしている。" translation="She has beautiful eyes" />
-	</definition>
-	<definition value="eyesight; sight; vision">
-		<see>目が見える</see>
-		<example value="ヘレン・ケラーは目と耳と口が不自由だった。"
-			translation="Helen Keller was blind, deaf and mute." />
-	</definition>
-	<definition value="look; stare; gaze; glance​">
-		<example value="彼は崇拝の眼で彼女を眺めた。"
-			translation="He regarded her with worship in his eyes." />
-	</definition>
-	<definition
-		value="notice; attention; observation; eyes (of the world, public, etc.)​" />
-	<definition value="an experience​" />
-	<definition value="viewpoint​" />
-	<definition value="discrimination; discernment; judgement; eye (e.g. for quality)​" />
-	<definition value="(an) appearance​" />
-	<definition value="chance (of success); possibility (of a good result)​">
-		<see>目がない</see>
-	</definition>
-	<definition
-		value="spacing (between crossed strands of a net, mesh, etc.); opening; stitch; texture; weave">
-		<see>編み目</see>
-	</definition>
-	<definition value="grain (of wood)​" />
-	<definition value="eye (of a storm, needle, etc.)​" />
-	<definition value="intersection (on a go board); square (on a chessboard)​" />
-	<definition value="dot (on a dice); pip; rolled number​" />
-	<definition value="graduation; division (of a scale)​" />
-	<definition value="tooth (of a saw, comb, etc.)​" />
+    <tag>adj-f</tag>
+    <definition>outer</definition>
+    <antonym value="インナー"/>
 </usage>
 ```
 
 ```xml
-<usage source="jmdict">
-	<tag>suf</tag>
-	<pitch>1</pitch>
-	<definition value="somewhat; -ish">
-		<see>大きめ</see>
-		<info>after adjective stem</info>
-	</definition>
-	<definition value="point (e.g. of change)">
-		<see>変わり目</see>
-		<see>折れ目</see>
-		<info>after -masu stem of verb</info>
-	</definition>
+<usage>
+    <tag>adv</tag>
+    <tag>adv-to</tag>
+    <tag>vs</tag>
+    <tag>on-mim</tag>
+    <definition>tedious</definition>
+    <definition>boring</definition>
+    <definition>being fed up with</definition>
+    <example translation="The kid is a pain in the neck.">あの子にはうんざりする。</example>
 </usage>
+```
+
+```xml
+<entry>
+    <form value="ええ"/>
+    <form value="えー"/>
+    <usage source="jmdict">
+        <tag>intj</tag>
+        <definition>yes</definition>
+        <definition>that is correct</definition>
+        <definition>right</definition>
+        <example translation="Yes, he's almost as tall as I am.">ええ、ほとんど私と同じくらいの背丈になっていますよ。</example>
+    </usage>
+    <usage>
+        <tag>intj</tag>
+        <definition>um</definition>
+        <definition>errr</definition>
+    </usage>
+    <usage>
+        <tag>intj</tag>
+        <definition>huh?</definition>
+    </usage>
+    <usage>
+        <tag>intj</tag>
+        <definition>grrr</definition>
+        <definition>gah</definition>
+        <definition>Must I?</definition>
+        <example translation="&quot;Lemme see your painting, Manaka.&quot; &quot;Must you? It's embarrassing!&quot;">「マナカの絵、見して」「えーー、恥ずかしいですよー」</example>
+    </usage>
+    <usage>
+        <tag>adj-f</tag>
+        <tag>ksb</tag>
+        <see value="良い"/>
+        <definition>good</definition>
+        <example translation="You're doing good work there.">君、ええ仕事をしてるな。</example>
+    </usage>
+</entry>
 ```
