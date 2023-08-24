@@ -3,87 +3,110 @@
 Here's a larger example of a dictionary with several entries to give an idea of how entries with different kinds of data might be structured.
 
 ```xml
-<dictionary name="Test Dictionary">
-    <entry term="見える" reading="みえる">
-        <see>見る</see>
-        <frequency>260</frequency>
-        <usage>
-            <tag>v1</tag>
-            <tag>vi</tag>
-            <pitch>2</pitch>
-            <definition value="to be seen; to be visible; to be in sight​">
-                <example value="聖霊がある方の上に下って、その上にとどまられるのが見えたなら、その方こそ聖霊によってバプテスマを授ける方である。"
-                    translation="The man on whom you see the Spirit come down and remain is he who will baptize with the Holy Spirit." />
-            </definition>
-            <definition value="to look; to seem; to appear​">
-                <example value="１１ページの地図はとても奇妙に見える。逆さまにしてみると、見慣れた地図になる。"
-                    translation="The map on page 11 looks very strange. Turn it upside down. Then it becomes a familiar map to you." />
-            </definition>
-            <definition value="to come" />
-        </usage>
-    </entry>
-    <entry term="見える" reading="まみえる">
-        <frequency>260</frequency>
-        <alt>謁える</alt>
-        <usage>
-            <tag>v1</tag>
-            <tag>vi</tag>
-            <pitch>3</pitch>
-            <definition value="〘hum〙 to have an audience; to meet; to see.​" />
-            <definition value="to face (an enemy); to confront.​" />
-            <definition value="to serve (esp. as one's wife)." />
-        </usage>
-    </entry>
-    <entry term="目" reading="め">
-        <frequency>177</frequency>
-        <alt>眼</alt>
+<dictionary name="Test Dictionary" version="0.1.5">
+    <entry>
+        <form value="種"/>
+        <reading value="たね"/>
+        <reading value="タネ">
+            <tag>sk</tag>
+        </reading>
         <usage>
             <tag>n</tag>
-            <pitch>1</pitch>
-            <definition value="eye; eyeball​">
-                <example value="彼女はきれいな目をしている。" translation="She has beautiful eyes" />
-            </definition>
-            <definition value="eyesight; sight; vision">
-                <see>目が見える</see>
-                <example value="ヘレン・ケラーは目と耳と口が不自由だった。"
-                    translation="Helen Keller was blind, deaf and mute." />
-            </definition>
-            <definition value="look; stare; gaze; glance​">
-                <example value="彼は崇拝の眼で彼女を眺めた。"
-                    translation="He regarded her with worship in his eyes." />
-            </definition>
-            <definition
-                value="notice; attention; observation; eyes (of the world, public, etc.)​" />
-            <definition value="an experience​" />
-            <definition value="viewpoint​" />
-            <definition value="discrimination; discernment; judgement; eye (e.g. for quality)​" />
-            <definition value="(an) appearance​" />
-            <definition value="chance (of success); possibility (of a good result)​">
-                <see>目がない</see>
-            </definition>
-            <definition
-                value="spacing (between crossed strands of a net, mesh, etc.); opening; stitch; texture; weave">
-                <see>編み目</see>
-            </definition>
-            <definition value="grain (of wood)​" />
-            <definition value="eye (of a storm, needle, etc.)​" />
-            <definition value="intersection (on a go board); square (on a chessboard)​" />
-            <definition value="dot (on a dice); pip; rolled number​" />
-            <definition value="graduation; division (of a scale)​" />
-            <definition value="tooth (of a saw, comb, etc.)​" />
+            <definition>seed (e.g. of a plant)</definition>
+            <definition>pip</definition>
+            <definition>kernel</definition>
+            <definition>stone (e.g. of a peach)</definition>
+            <example translation="You must sow before you can reap.">蒔かぬ種は生えない。</example>
         </usage>
         <usage>
-            <tag>suf</tag>
-            <pitch>1</pitch>
-            <definition value="somewhat; -ish">
-                <see>大きめ</see>
-                <info>after adjective stem</info>
-            </definition>
-            <definition value="point (e.g. of change)">
-                <see>変わり目</see>
-                <see>折れ目</see>
-                <info>after -masu stem of verb</info>
-            </definition>
+            <tag>n</tag>
+            <definition>progeny</definition>
+            <definition>offspring</definition>
+            <definition>issue</definition>
+            <definition>breed</definition>
+        </usage>
+        <usage>
+            <tag>n</tag>
+            <see value="胤"/>
+            <definition>paternal blood</definition>
+            <definition>lineage</definition>
+        </usage>
+        <usage>
+            <tag>n</tag>
+            <definition>sperm</definition>
+            <definition>semen</definition>
+            <definition>seed</definition>
+        </usage>
+        <usage>
+            <tag>n</tag>
+            <definition>cause</definition>
+            <definition>source</definition>
+            <definition>seed</definition>
+            <definition>origin</definition>
+            <example translation="If you do that, you're going to subject yourself to ridicule.">そんなことをすれば笑いものの種なるよ。</example>
+        </usage>
+        <usage>
+            <tag>n</tag>
+            <definition>material (e.g. for an article)</definition>
+            <definition>matter (e.g. of a story)</definition>
+            <definition>subject (of discussion)</definition>
+            <definition>theme</definition>
+            <definition>(news) copy</definition>
+            <definition>source (of a story)</definition>
+        </usage>
+        <usage>
+            <tag>n</tag>
+            <tag>food</tag>
+            <definition>ingredient</definition>
+            <definition>main ingredient (of a piece of sushi)</definition>
+            <definition>leaven</definition>
+        </usage>
+        <usage>
+            <tag>n</tag>
+            <definition>mechanism (of a magic trick, etc.)</definition>
+            <definition>secret</definition>
+            <definition>trickery</definition>
+        </usage>
+        <usage>
+            <tag>n</tag>
+            <tag>uk</tag>
+            <tag>hanaf</tag>
+            <info>oft. as タネ</info>
+            <definition>10-point card</definition>
+            <definition>tane</definition>
+            <definition>animal card</definition>
+        </usage>
+    </entry>
+    <entry>
+        <form value="種子"/>
+        <reading value="しゅし"/>
+        <usage>
+            <tag>n</tag>
+            <definition>seed</definition>
+            <definition>pit</definition>
+        </usage>
+    </entry>
+    <entry>
+        <form value="種族"/>
+        <reading value="しゅぞく"/>
+        <usage>
+            <tag>n</tag>
+            <definition>race</definition>
+            <definition>tribe</definition>
+            <definition>ethnic group</definition>
+            <example translation="There are still some savage tribes on that island.">その島には未開種族がいる。</example>
+        </usage>
+        <usage>
+            <tag>n</tag>
+            <definition>species</definition>
+            <definition>genus</definition>
+            <definition>family</definition>
+            <example translation="The tiger is a vanishing species.">虎は消滅しかかっている種族である。</example>
+        </usage>
+        <usage>
+            <tag>n</tag>
+            <tag>astron</tag>
+            <definition>stellar population (i.e. population I, II and III)</definition>
         </usage>
     </entry>
 </dictionary>
