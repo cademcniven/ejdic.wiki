@@ -20,6 +20,7 @@ The following tags are valid:
 | `io` | irregular okurigana usage |
 | `oK` | word containing out-dated kanji or kanji usage |
 | `rK` | rarely-used kanji form |
+| `sK` | search-only kanji form |
 
 ## Tagging `<reading>`
 
@@ -30,6 +31,7 @@ The following tags are valid:
 | `gikun` | gikun (meaning as reading) or jukujikun (special kanji reading) |
 | `ik` | word containing irregular kana usage |
 | `ok` | out-dated or obsolete kana usage |
+| `sk` | search-only kana form |
 
 ## Tagging `<usage>`
 
