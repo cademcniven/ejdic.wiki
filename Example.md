@@ -6,16 +6,32 @@ The `example` tag contains an example sentence, and optionally a translation of 
 
 | attribute | required | description |
 | --- | --- | --- |
-| `value` | yes | the example sentence |
 | `translation` | no | a translation of the example sentence |
 | `source` | no | where the example sentence came from |
+| `source_url` | no | a link to the source of the example sentence |
 
 ## Examples
 
 ```xml
-<example value="１１ページの地図はとても奇妙に見える。逆さまにしてみると、見慣れた地図になる。" translation="The map on page 11 looks very strange. Turn it upside down. Then it becomes a familiar map to you." />
+<example>トムは美しい貝がらを浜辺でひろった。</example>
 ```
 
 ```xml
-<example value="彼女はきれいな目をしている。" source="tatoeba" />
+<example translation="The history of all hitherto existing societies is the history of class struggles.">昔から今に至るまで存在する、あらゆる社会の歴史は階級闘争の歴史である。</example>
+```
+
+```xml
+<example source="塔の管理をしてみよう" source_url="https://ncode.syosetu.com/n2216bz/523/">案内された部屋は、高級な調度品が揃っている部屋だった。</example>
+```
+
+```xml
+<entry>
+    <form value="外気"/>
+    <reading value="がいき"/>
+    <usage>
+        <tag>n</tag>
+        <definition>open air</definition>
+        <example translation="The air feels cold this morning; winter is approaching.">今朝は外気が冷たく感じる、もう冬が近づいている。</example>
+    </usage>
+</entry>
 ```
