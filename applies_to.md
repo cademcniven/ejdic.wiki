@@ -6,7 +6,9 @@ The `applies_to` tag restricts another tag to only apply to a certain form or re
 
 | attribute | required | description |
 | --- | --- | --- |
-| reading | no | reading of the word that it applies to |
+| `reading` | no | reading of the word that it applies to |
+
+While `reading` isn't required, you can run into issues if you don't include it where it's needed. For example, if a word has multiple readings, each reading will likely have its own unique pitch accent. If you omit `reading` in this case, it will apply to **all** readings of a form, which is probably unintended behavior.
 
 ## Examples
 
