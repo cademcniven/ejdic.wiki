@@ -57,6 +57,12 @@ The `applies_to` tag restricts another tag to only apply to a certain form or re
 ```
 
 ```xml
+<frequency value="46043" source="Innocent Ranked">
+    <applies_to>弄り回す</applies_to>
+</frequency>
+```
+
+```xml
 <pitch value="1" source="ojad">
     <applies_to reading="よむ">読む</applies_to>
 </pitch>
