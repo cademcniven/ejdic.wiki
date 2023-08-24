@@ -13,21 +13,16 @@ The `info` tag contains additional information about a word, such as when a cert
 ```
 
 ```xml
-<entry term="に付けて" reading="につけて">
+<entry>
+    <form value="冠省"/>
+    <reading value="かんしょう"/>
+    <reading value="かんせい">
+        <tag>ik</tag>
+    </reading>
     <usage>
-        <tag>exp</tag>
-        <tag>uk</tag>
-        <info>following a verb of cognition, e.g. 見る, 思う</info>
-        <definition value="every time"/>
-        <definition value="whenever"/>
-        <definition value="as"/>
-    </usage>
-    <usage>
-        <tag>exp</tag>
-        <tag>uk</tag>
-        <info>as ...につけて...につけて</info>
-        <definition value="whether"/>
-        <definition value="in (either case)"/>
+        <tag>n</tag>
+        <info>formal salutation for a brief letter</info>
+        <definition>Forgive me for dispensing with the preliminaries, but I hasten to inform you that...</definition>
     </usage>
 </entry>
 ```
